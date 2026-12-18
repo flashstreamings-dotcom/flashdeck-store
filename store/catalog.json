@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "storeBanner": "https://raw.githubusercontent.com/flashstreamings-dotcom/flashdeck-store/main/store/art/badland-2-storeBanner-1791910693-17ee27.jpg",
   "games": [
     {
@@ -382,6 +382,35 @@
       "synopsis": "Break through ceilings, rescue princesses and escape boiling lava as you slash your way to the top of the Knightmare Tower!",
       "title": "Knightmare Tower",
       "versionName": "1.0.2"
+    },
+    {
+      "id": "efootball",
+      "title": "eFootball",
+      "category": "Esportes",
+      "packageName": "com.konami.efootball",
+      "versionName": "1.0",
+      "published": true,
+      "releaseNotes": "",
+      "rating": "Livre",
+      "synopsis": "Aclamado jogo de futebol da konami",
+      "language": "Português",
+      "coverMode": "fill",
+      "bannerMode": "fill",
+      "minAndroid": 21,
+      "minRamMb": 1024,
+      "storageMb": 500,
+      "requiredAbi": "universal",
+      "controller": "recommended",
+      "players": "1 jogador",
+      "internetRequired": false,
+      "screenshots": [],
+      "icon": "https://raw.githubusercontent.com/flashstreamings-dotcom/flashdeck-store/main/store/art/efootball-icon-1797554652-45b02a.png",
+      "cover": "https://raw.githubusercontent.com/flashstreamings-dotcom/flashdeck-store/main/store/art/efootball-cover-1797554654-b2643b.jpg",
+      "banner": "https://raw.githubusercontent.com/flashstreamings-dotcom/flashdeck-store/main/store/art/efootball-banner-1797554656-a7cbc3.jpg",
+      "apk": "https://dl.dlapk.net/file/rs36FdF56V0MzghVZuxmSxgeRcKV6ihyGJgLda462Nn6p32cbO87hlFZsddgJx5oarN7KRUj6U62AvzIDO6ULdhSs4S17GzuYQ0tam4f_AJfn2JNaWvlj4eCmyli8jdx1BH98-WU2G4Kfxwd3DjYN_vY-uQ5ljrpH38lraoDQBS1OOPJsswPiz9L84KrAhuOI-U8jpQ7Xi8PFKCZjmsTQE0x9nWElOicWQPdzoOIHJoi1iYU4YeDbGEfni8u4d205p0JKMi7I5Uea4kJiOZHi3MoB6IBkqq-dJSKfEBLZc0nL0lyFRtVcRrT_RtSa2fAmDvf8AwMgw",
+      "packageType": "xapk",
+      "apkByAbi": {},
+      "sha256": ""
     }
   ],
   "launcherUpdate": {
